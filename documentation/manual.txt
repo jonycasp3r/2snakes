@@ -1,0 +1,5 @@
+Snakes is a game for 2 players. You can win if enemy player lost all his lives or you take 5 apples in one round. In the corner of the wall you can check number of your lives and score - P1 top, P2 bottom. Scores reset after every crash. In the menu Player 1 chooses speed - Easy or hard. You can check condition of the snakes by LED lights - Green mean default condition, blue blink when snakes take apple and red turn on after crash.
+
+Keys:
+Player 1 a, s, space or red button
+Player 2 k, l, or blue button

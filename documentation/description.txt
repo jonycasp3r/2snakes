@@ -1,0 +1,25 @@
+Struct TurnLeft, Struct TurnRight - Change direction of unit vector, change values of direction1, direction2
+void WallsAndEmptyBoard - Spawn walls and empty place on the board, change values of board
+void SnakesSpawn - Spawn snakes on the board, change values of board
+void MaxScoreAndLives - Spawn visualization of max score and lives on the board, change values of board
+void FoodSpawn - Spawn food randomly on the board, change values of board
+void Background - Set up background in the menu, change values of boardtext
+int ButtonIsLeft, int ButtonIsRight - Return true or false - 1 or 0
+int IsFood - Returns true or false
+int NewHead - Head update, set new coord of head
+int IsCrash - Returns true or false
+unsigned Colour - Convert colour from custom values to RGB565
+int char_width - Returns width of char
+void draw_char - Letters, changes values in boardtext
+void draw_text - Text, using void draw_char
+
+int *board - Game board, resolution 48x32, on the display in 1:10 scale, using custom values (-1 wall, 1 player 1, 2 player 2, 3 food
+unsigned short *boardtext - Board used in the menu, resolution 480x320
+direction - Unit vector
+head - Coords of heads
+left/right - True if left/right key on the keyboard was pressed
+Left/RightButton - Check position of button
+score - Score of snake in one round
+round_restart - True if round has to be restarted
+gameover - True if one of the players won
+life - Snakes lives
